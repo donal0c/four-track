@@ -1,13 +1,14 @@
 # Four Track
 
-A dead-simple guitar looper: record a riff, it loops, play over it, stack up to four layers.
-One file (`index.html`), no install, no build. Runs in Chrome.
+**Arm the looper, put both hands back on the guitar and play. Recording starts on your first note.**
 
-**Live:** https://four-track.vercel.app
+[Try Four Track in Chrome](https://four-track.vercel.app)
 
-![Three layers looping](screenshots/layers.jpg)
+![Three guitar layers looping together](screenshots/layers.jpg)
 
-![Recording a fourth layer](screenshots/recording.jpg)
+Close the loop at the end of the riff, then add up to three more parts. A keyboard or compatible foot pedal can handle recording, undo and stop while you play. The whole looper fits in one HTML file.
+
+![Recording the fourth part](screenshots/recording.jpg)
 
 ## Using it
 
@@ -31,8 +32,8 @@ Any USB foot switch or Bluetooth page-turner pedal that types those keys works w
 
 The browser can only estimate the delay. To nudge it, open the browser console on the page and run
 `localStorage.setItem('ft-nudge-ms', '20')` (positive if layers land late, negative if early), then reload.
-If this is ever needed, it's the cue to build a proper "tap along" calibration.
 
-## Not in v0 (add only when he asks)
 
-Saving / downloading loops · volume per layer · output device picker · drums or click.
+## Limits
+
+Loops are for the current session. There is no audio export, individual layer volume, output picker or built-in click.
